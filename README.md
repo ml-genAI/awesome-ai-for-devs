@@ -344,5 +344,6 @@ A curated collection of innovative AI projects and resources.
 - [MegaParse](https://github.com/QuivrHQ/MegaParse) - ⭐ 4,869
   - File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs. 
 - [ScholarXIV](https://github.com/dagmawibabi/ScholarXIV) - ⭐ 834
-  - ScholArxiv is an open-source, aesthetic, minimal and AI powered app that allows users to search, read, bookmark, share, download and view summaries of academic papers from the arXiv repository.
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin for SEO and Google Ads
 
+  - ScholArxiv is an open-source, aesthetic, minimal and AI powered app that allows users to search, read, bookmark, share, download and view summaries of academic papers from the arXiv repository.
