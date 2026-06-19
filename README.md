@@ -9,7 +9,7 @@ A curated collection of innovative AI projects and resources.
 - [Chat client](#chat-client) (5 repositories)
 - [Code tools](#code-tools) (11 repositories)
 - [LLM Services](#llm-services) (22 repositories)
-- [MCP (Model context protocol)](#mcp-model-context-protocol) (0 repositories)
+- [MCP (Model context protocol)](#mcp-model-context-protocol) (1 repositories)
 - [Prompt Engineering](#prompt-engineering) (13 repositories)
 - [Pure LLM](#pure-llm) (2 repositories)
 - [Rag](#rag) (2 repositories)
@@ -232,7 +232,10 @@ A curated collection of innovative AI projects and resources.
   - Curated resources about automated GUI computer-use via LLMs.  Highly opinionated, focus is on quality vs quantity.
 
 ### MCP (Model context protocol) {mcp-model-context-protocol}
-*0 repositories*
+*1 repositories*
+
+- [NotFair](https://github.com/nowork-studio/NotFair) - ⭐ 2,924
+  - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. Skill areas: [seo/](https://github.com/nowork-studio/NotFair/tree/main/seo), [google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads), [meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads).
 
 ### Prompt Engineering {prompt-engineering}
 *13 repositories*
