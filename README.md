@@ -9,7 +9,7 @@ A curated collection of innovative AI projects and resources.
 - [Chat client](#chat-client) (5 repositories)
 - [Code tools](#code-tools) (11 repositories)
 - [LLM Services](#llm-services) (22 repositories)
-- [MCP (Model context protocol)](#mcp-model-context-protocol) (0 repositories)
+- [MCP (Model context protocol)](#mcp-model-context-protocol) (1 repositories)
 - [Prompt Engineering](#prompt-engineering) (13 repositories)
 - [Pure LLM](#pure-llm) (2 repositories)
 - [Rag](#rag) (2 repositories)
@@ -232,7 +232,10 @@ A curated collection of innovative AI projects and resources.
   - Curated resources about automated GUI computer-use via LLMs.  Highly opinionated, focus is on quality vs quantity.
 
 ### MCP (Model context protocol) {mcp-model-context-protocol}
-*0 repositories*
+*1 repositories*
+
+- [mcp](https://github.com/runapi-ai/mcp) - ⭐ 54
+  - RunAPI MCP server for model discovery, pricing lookup, media task creation, and balance checks.
 
 ### Prompt Engineering {prompt-engineering}
 *13 repositories*
