@@ -13,7 +13,7 @@ A curated collection of innovative AI projects and resources.
 - [Prompt Engineering](#prompt-engineering) (13 repositories)
 - [Pure LLM](#pure-llm) (2 repositories)
 - [Rag](#rag) (2 repositories)
-- [llm Test](#llm-test) (1 repositories)
+- [llm Test](#llm-test) (2 repositories)
 - [llm papers](#llm-papers) (0 repositories)
 - [llm tools](#llm-tools) (11 repositories)
 
@@ -312,10 +312,12 @@ A curated collection of innovative AI projects and resources.
     - RAGFlow is an open-source RAG (Retrieval-Augmented Generation) engine based on deep document understanding.
 
 ### llm Test {llm-test}
-*1 repositories*
+*2 repositories*
 
 - [promptfoo](https://github.com/promptfoo/promptfoo) - ⭐ 5,103
   - Test your prompts, agents, and RAGs. Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.
+- [agent-qa](https://github.com/vostride/agent-qa) - ⭐ 933
+  - Source-available framework for evaluating AI agents on repeatable browser and mobile tasks, with trajectory capture and pass/fail assertions. Releases use FSL-1.1-ALv2 and convert to Apache-2.0 after two years.
 
 ### llm papers {llm-papers}
 *0 repositories*
