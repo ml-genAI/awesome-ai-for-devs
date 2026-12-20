@@ -9,7 +9,7 @@ A curated collection of innovative AI projects and resources.
 - [Chat client](#chat-client) (5 repositories)
 - [Code tools](#code-tools) (11 repositories)
 - [LLM Services](#llm-services) (22 repositories)
-- [MCP (Model context protocol)](#mcp-model-context-protocol) (0 repositories)
+- [MCP (Model context protocol)](#mcp-model-context-protocol) (1 repository)
 - [Prompt Engineering](#prompt-engineering) (13 repositories)
 - [Pure LLM](#pure-llm) (2 repositories)
 - [Rag](#rag) (2 repositories)
@@ -232,7 +232,10 @@ A curated collection of innovative AI projects and resources.
   - Curated resources about automated GUI computer-use via LLMs.  Highly opinionated, focus is on quality vs quantity.
 
 ### MCP (Model context protocol) {mcp-model-context-protocol}
-*0 repositories*
+*1 repository*
+
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)
+  - Free model discovery, prices and API docs for a privacy-focused AI router with no registration, uncensored models and abliterated routes. Inference is separate and prepaid.
 
 ### Prompt Engineering {prompt-engineering}
 *13 repositories*
