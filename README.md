@@ -317,6 +317,9 @@ A curated collection of innovative AI projects and resources.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - ⭐ 5,103
   - Test your prompts, agents, and RAGs. Red teaming, pentesting, and vulnerability scanning for LLMs. Compare performance of GPT, Claude, Gemini, Llama, and more. Simple declarative configs with command line and CI/CD integration.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)
+  - Tutor skill and scripted model-behavior benchmark with code-based checks; mock runs need no API key, while real-model runs do.
 ### llm papers {llm-papers}
 *0 repositories*
 
