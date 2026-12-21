@@ -170,6 +170,7 @@ A curated collection of innovative AI projects and resources.
   - An open source implementation of OpenAI's ChatGPT Code interpreter
 - [aiCoder](https://github.com/mmiscool/aiCoder) - ⭐ 83
   - A tool to write JS libraries using AI. The first and only tool that is using ASTs to perform surgical changes to existing code files with out mangling the code.  https://aicoderproject.com/
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
   ### vscode ai plugin {vscode-ai-plugin}
   *4 repositories*
